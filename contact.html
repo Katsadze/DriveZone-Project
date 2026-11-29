@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Drive Zone</title>
+    <meta name="description" content="Need a hand? Contact Drive Zone by email, phone or the contact form, visit our store, or read our frequently asked questions.">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="contact.css">
+
+</head>
+<body>
+
+    <!--  HEADER  -->
+    <header class="site-header">
+        
+        <input type="checkbox" id="nav-check" class="nav-check" aria-label="Toggle menu">
+        
+        <div class="bar">
+            <a href="index.html" class="brand" aria-label="Drive Zone home">
+
+                <span class="brand-icon"><i class="fa-solid fa-car-side" aria-hidden="true"></i></span>
+
+                <span class="brand-name">Drive Zone</span>
+            </a>
+
+            <label for="nav-check" class="burger" aria-hidden="true"><i class="fa-solid fa-bars"></i>
+            </label>
+
+            <nav class="nav" aria-label="Main navigation">
+
+                <div class="has-dropdown">
+
+                    <a href="shop.html" class="dd-toggle" aria-haspopup="true">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+
+                    <div class="dropdown">
+                        <a href="shop.html">All Products</a>
+                        <a href="interior accessories.html">Interior Accessories</a>
+                        <a href="exterior accessories.html">Exterior Accessories</a>
+                        <a href="car-care.html">Car Care &amp; Cleaning</a>
+                    </div>
+
+                </div>
+                <a href="shop.html#sale">On Sale</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" aria-current="page">Contact Us</a>
+                <a href="login.html" class="nav-login"><i class="fa-solid fa-circle-user" aria-hidden="true"></i> Log In</a>
+                <a href="cart.html" class="nav-cart" aria-label="Cart, 0 items">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!--  CONTACT  -->
+        <section class="contact">
+            <div class="wrap">
+                <h1>Need a Hand?</h1>
+                <p class="contact-lead">Questions about a product, an order or fitting something to your car? Get in touch and we will gladly help.</p>
+
+                <div class="contact-grid">
+
+                    <!-- LEFT: details + map -->
+                    <div class="contact-info">
+                        <h2>Contact Us</h2>
+
+                        <ul class="info-list">
+                            <li>
+                                <span class="info-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+
+                                <div><strong>Email</strong><a href="mailto:DriveZone@gmail.com">DriveZone@gmail.com</a>
+                              </div>
+                            </li>
+                            <li>
+                                <span class="info-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+
+                                <div><strong>Phone</strong><a href="tel:+0000000000">000-000-0000</a>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+
+                                <div><strong>Store</strong>
+                                    <span>500 Terry Francine Street<br>San Francisco, CA 94158</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+
+                                <div><strong>Opening hours</strong>
+
+                                    <span>Mon - Fri: 9am - 9pm</span>
+                              </div>
+                            </li>
+                        </ul>
+
+                        <figure class="map-slot">
+                            
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.8250319020176!2d-122.39054302615345!3d37.77070061239789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808f7fc51755cf9b%3A0xfb7feafb9a268753!2s500%20Terry%20Francine%20Street%2C%20San%20Francisco%2C%20CA%2094158%2C%20USA!5e0!3m2!1sen!2sge!4v1795933900728!5m2!1sen!2sge" title="Drive Zone store location" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                            </iframe>
+                        </figure>
+                    </div>
+
+                    <!-- RIGHT SIDE FORM--------->
+                    <form class="contact-form" action="#" method="post">
+                       
+                        <h2 class="form-title">Send us a message</h2>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="first-name">First name <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input type="text" id="first-name" name="first_name" required autocomplete="given-name">
+                            </div>
+
+                            <div class="field">
+                                <label for="last-name">Last name <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input type="text" id="last-name" name="last_name" required autocomplete="family-name">
+                            </div>
+                        </div>
+
+                        <div class="field-row">
+
+                            <div class="field">
+                                <label for="email">Email <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input type="email" id="email" name="email" required autocomplete="email">
+                            </div>
+
+                            <div class="field">
+                                <label for="phone">Phone</label>
+
+                                <input type="tel" id="phone" name="phone" autocomplete="tel">
+                            </div>
+                        </div>
+
+                        <div class="field field-message">
+                            <label for="message">Leave us a message</label>
+
+                            <textarea id="message" name="message" rows="5">
+                            </textarea>
+                        </div>
+
+                        <button type="submit" class="pill pill-accent submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ--------  -->
+        <section class="faq" aria-labelledby="faq-title">
+
+            <div class="faq-inner">
+
+                <h2 id="faq-title">Frequently Asked Questions</h2>
+
+                
+                <div class="faq-tabs">
+
+                    <input type="radio" name="faq-tab" id="tab-general" class="tab-radio" checked>
+
+                    <input type="radio" name="faq-tab" id="tab-orders" class="tab-radio">
+
+                    <div class="tab-list">
+                        <label for="tab-general">General</label>
+                        <label for="tab-orders">Orders &amp; Shipping</label>
+                    </div>
+
+                    <div class="faq-panel panel-general">
+                    <details class="faq-item" open>
+                        <summary>Where can I buy Drive Zone products?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>You can shop online at any time, or visit us in store. Our opening hours and address are listed above and in the footer of every page.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Will the accessories fit my car?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>Product pages list the compatible makes and models where it matters. If you are not sure, send us your car’s make, model and year using the form above and we will help you choose the right part.</p
+                            ></div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How can I contact customer support?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                        <div class="faq-answer"><p>Email us, call us during opening hours, or leave a message with the form above. We aim to reply as soon as possible.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you offer car care advice?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>Yes. If you are unsure which cleaning or polishing products suit your car, ask us and we will recommend the right ones.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Are the products easy to install myself?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>Many accessories, such as seat covers, floor mats, phone holders and steering wheel covers, can be fitted at home without special tools. For larger parts like spoilers or wheels, we recommend professional installation.</p></div>
+                    </details>
+                    </div>
+
+                    <div class="faq-panel panel-orders">
+                    <details class="faq-item" open>
+                        <summary>How much is shipping and how long does it take?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>Shipping costs and delivery times are shown at checkout before you pay. For full details, read our <a href="shipping.html">Shipping Policy</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How can I track my order?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>Once your order has shipped, we will email you a confirmation with the delivery details. If you have not received it within a few days of ordering, contact us with your name and order number.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I change or cancel my order?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>Please contact us as soon as possible with your order number. If the order has not been shipped yet, we will do our best to change or cancel it.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What if my item arrives damaged or is not the one I ordered?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>We are sorry if that happens. Contact us within a few days of delivery with your order number and a photo of the item, and we will arrange a replacement or a refund.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What if I want to return an item?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>Our <a href="refund.html">Refund Policy</a> explains how returns and refunds work. If you need help with a return, contact us with your order details.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Which payment methods do you accept?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </summary>
+                        <div class="faq-answer"><p>We accept the major credit and debit cards and PayPal. The available options are shown at checkout.</p>
+                        </div>
+                    </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!--  FOOTER------  -->
+    <footer class="footer">
+
+        <div class="wrap footer-grid">
+
+            <div class="footer-brand">
+
+                <span class="brand-icon big"><i class="fa-solid fa-car-side" aria-hidden="true"></i>
+                </span>
+                <span class="brand-name">Drive Zone</span>
+            </div>
+
+            <nav class="f-col" aria-label="Products">
+                <h3>Products</h3>
+                <a href="shop.html">All Products</a>
+                <a href="interior accessories.html">Interior Accessories</a>
+                <a href="exterior accessories.html">Exterior Accessories</a>
+                <a href="car-care.html">Car Care &amp; Cleaning</a>
+            </nav>
+
+            <div class="f-col">
+                <h3>Store</h3>
+                <p>123 Your Street Name<br>City, Country</p>
+                <p>Mon - Fri: 9am - 9pm</p>
+                <p><a href="mailto:info@example.com">info@example.com</a></p>
+                <p><a href="tel:+0000000000">000-000-0000</a></p>
+            </div>
+
+            <nav class="f-col" aria-label="Policy">
+                <h3>Policy</h3>
+                <a href="terms.html">Terms &amp; Conditions</a>
+                <a href="shipping.html">Shipping Policy</a>
+                <a href="refund.html">Refund Policy</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookie Policy</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+        </div>
+
+        <div class="wrap footer-lower">
+
+            <div class="payments">
+
+                <h3>Payment Methods</h3>
+
+                <p aria-label="Accepted cards: Visa, Mastercard, American Express, Discover, PayPal">
+
+                    <i class="fa-brands fa-cc-visa" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-mastercard" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-amex" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-jcb" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-discover" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-diners-club" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-paypal" aria-hidden="true"></i>
+                </p>
+            </div>
+
+            <div class="community">
+
+                <h3>Join the Community</h3>
+                
+                <p>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                </p>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 by Drive Zone. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -4,6 +4,12 @@
     margin: 0;
 }
 
+@font-face{
+    font-family: "Black-ops";
+    src: url("BlackOpsOne-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+
 
 .nav a[aria-current="page"] { 
     text-decoration: underline; 

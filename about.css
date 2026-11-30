@@ -18,8 +18,9 @@
 
     background:
         linear-gradient(rgba(10,6,3,.55), rgba(10,6,3,.55)),
-        linear-gradient(135deg, #1b0e07, #2e1305 50%, #120905);
+        linear-gradient(135deg, #1b0e07, #2e1305 50%, #120905);    
 }
+
 .page-hero-grid {
     display: flex;
     align-items: center;

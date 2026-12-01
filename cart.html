@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Drive Zone</title>
+    <meta name="description" content="Your Drive Zone shopping cart. Review your items, apply a promo code and check out securely.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+
+    <!-- HEADER --------- -->
+
+    <header class="site-header">
+        <input type="checkbox" id="nav-check" class="nav-check" aria-label="Toggle menu">
+
+        <div class="bar">
+            <a href="index.html" class="brand" aria-label="Drive Zone home">
+                <span class="brand-icon"><i class="fa-solid fa-car-side" aria-hidden="true"></i></span>
+                <span class="brand-name">Drive Zone</span>
+            </a>
+
+            <label for="nav-check" class="burger" aria-hidden="true"><i class="fa-solid fa-bars"></i>
+            </label>
+
+            <nav class="nav" aria-label="Main navigation">
+
+                <div class="has-dropdown">
+                    <a href="shop.html" class="dd-toggle" aria-haspopup="true">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                    <div class="dropdown">
+                        <a href="shop.html">All Products</a>
+                        <a href="interior accessories.html">Interior Accessories</a>
+                        <a href="exterior accessories.html">Exterior Accessories</a>
+                        <a href="car-care.html">Car Care &amp; Cleaning</a>
+                    </div>
+                </div>
+
+                <a href="shop.html#sale">On Sale</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="login.html" class="nav-login"><i class="fa-solid fa-circle-user" aria-hidden="true"></i> Log In</a>
+                <a href="cart.html" class="nav-cart" aria-label="Cart, 0 items" aria-current="page">
+
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- MAIN CART SECTION -->
+
+     <main>
+
+        <section class="cart wrap">
+
+            <nav class="crumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span aria-hidden="true">/</span>
+                 <span aria-current="page">Shopping Cart</span>
+            </nav>
+
+            <header class="cart-head">
+                <h1>Shopping Cart</h1>
+                 <p class="cart-count-pill"><strong>0</strong> items</p>
+            </header>
+
+
+            <!-- CART ITEMS LEFT GRID------- -->
+
+             <div class="cart-grid">
+
+                <div class="cart-main">
+                    <div class="cart-empty">
+                        <div class="empty-icon" aria-hidden="true"><i class="fa-solid fa-cart-shopping"></i></div>
+                        <h2>Your cart is empty</h2>
+                        <p class="empty-text">You have <strong>0 items</strong> in your cart. Looks like you haven’t added anything yet. Explore our accessories and find something for your car.</p>
+
+                        <div class="empty-actions">
+                            <a href="shop.html" class="pill pill-accent">Continue Shopping <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                            <a href="shop.html#sale" class="pill pill-outline">View Sale Items</a>
+                        </div>
+
+                        <p class="chips-title">Or browse by category</p>
+                        <ul class="chips">
+                            <li><a href="interior accessories.html"><i class="fa-solid fa-couch" aria-hidden="true"></i> Interior</a></li>
+                            <li><a href="exterior accessories.html"><i class="fa-solid fa-car-side" aria-hidden="true"></i> Exterior</a></li>
+                            <li><a href="car-care.html"><i class="fa-solid fa-spray-can-sparkles" aria-hidden="true"></i> Car Care</a></li>
+                        </ul>
+                    </div>
+                    <article class="p-card">
+                <a class="p-media" href="shop.html" aria-label="Aurora LED Headlight Kit">
+                    <figure class="ph"><img src="4066b1d52200f26f04a55551e3600896.jpg" alt="ports car with bright LED headlights" loading="lazy"></figure>
+                </a>
+                <h3>Aurora LED Headlights Kit</h3>
+                <p class="p-price">$120.00</p>
+                <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+            </article>
+        </div>
+
+        <!-- RIGHT--- ORDER SUMMARY------ -->
+
+         <aside class="cart-summary" aria-labelledby="sum-title">
+
+                    <h2 id="sum-title">Order Summary</h2>
+
+                    <div class="deal">
+                        <p class="deal-text"><i class="fa-solid fa-tags" aria-hidden="true"></i> Spend <strong>$125.00</strong> to save <strong>20%</strong>
+                        </p>
+                        <div class="deal-bar" role="progressbar" aria-label="Progress towards 20% off" aria-valuemin="0" aria-valuemax="125" aria-valuenow="0">
+
+                            <span class="deal-fill"></span>
+                        </div>
+
+                        <p class="deal-note">You are $125.00 away from your discount.</p>
+                    </div>
+
+                    <dl class="totals">
+                        <div><dt>Subtotal</dt><dd>$0.00</dd></div>
+                        <div><dt>Discount</dt><dd>&ndash; $0.00</dd></div>
+                        <div><dt>Shipping</dt><dd class="muted">Calculated at checkout</dd></div>
+                        <div class="total-row"><dt>Total</dt><dd>$0.00</dd></div>
+                    </dl>
+
+                     <form class="promo" action="#" method="post">
+
+                        <label for="promo-code">Promo code</label>
+
+                        <div class="promo-row">
+                            <input type="text" id="promo-code" name="promo" placeholder="Enter code" disabled>
+                            <button type="submit" class="pill pill-white" disabled>Apply</button>
+                        </div>
+                    </form>
+
+                    <button type="button" class="pill pill-accent checkout" disabled>Proceed to Checkout</button>
+
+                    <p class="secure"><i class="fa-solid fa-lock" aria-hidden="true"></i> Secure checkout. Add items to your cart to continue.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- TRSUT SECTION------------ -->
+
+        <section class="cart-trust" aria-label="Why shop with us">
+
+            <ul class="trust-grid wrap">
+                <li>
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <div><strong>Secure payments</strong><span>Your details stay protected</span></div>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+                    <div><strong>Fast delivery</strong><span>See our <a href="shipping.html">Shipping Policy</a></span></div>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                    <div><strong>Easy returns</strong><span>See our <a href="refund.html">Refund Policy</a></span></div>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-headset" aria-hidden="true"></i>
+                    <div><strong>Need help?</strong><span><a href="contact.html">Contact our team</a></span>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+
+        <!-- MAY ALSO LIKE--- SECTION--------- -->
+
+        <section class="block wrap" aria-labelledby="more-title">
+
+            <div class="block-head">
+
+                <h2 id="more-title">You May Also Like</h2>
+
+                <a href="shop.html" class="pill pill-white">View All</a>
+            </div>
+
+            <div class="carousel" tabindex="0" aria-label="Recommended products, scroll sideways for more">
+
+                <article class="p-card">
+                    <a class="p-media" href="shop.html" aria-label="Aurora LED Headlight Kit">
+                       
+                        <figure class="ph"> <img src="https://i.pinimg.com/1200x/79/1a/af/791aaff7dbad392e1cec611176bc4a56.jpg" alt="Digital Tire Pressure Gauge" loading="lazy"></figure>
+                    </a>
+
+                    <h3>Digital Tire Pressure Gauge</h3>
+
+                    <p class="p-price">$39.99</p>
+                    <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                </article>
+
+
+                <article class="p-card">
+                    <a class="p-media" href="shop.html" aria-label="4K Smart Dash Camera">
+                        
+                        <figure class="ph"><img src="https://img.magnific.com/premium-photo/video-camera-attached-windshield-car-record-driving-prevent-danger-from-driving_11304-1843.jpg?semt=ais_hybrid&w=740&q=80" alt="4K Smart Dash Camera" loading="lazy"></figure>
+                    </a>
+
+                    <h3>4K Smart Dash Camera</h3>
+                    <p class="p-price">$229.00</p>
+                    <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                </article>
+
+
+                <article class="p-card">
+                    <a class="p-media" href="shop.html" aria-label="Wireless Car Charger">
+                        
+                        <figure class="ph"><img src="https://image.made-in-china.com/2f0j00apsbyhPJEGgd/Latest-Design-a-Set-of-Car-Seat-Cover-Black-Sports-Style-Leather-Interior-Trims.webp" alt="Sport Leather Seat Covers" alt="Wireless Car Charger" loading="lazy"></figure>
+                    </a>
+                    <h3>Wireless Car Charger</h3>
+                    <p class="p-price">$34.99</p>
+                    <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                </article>
+
+
+                <article class="p-card">
+                    <a class="p-media" href="shop.html" aria-label="Ultimate Car Care Kit">
+                       
+                        <figure class="ph"><img src="https://i.pinimg.com/736x/48/d2/88/48d2887d9bd79385c27a38ca2c7ed123.jpg" alt="Magnetic Phone Mount" loading="lazy"></figure>
+                    </a>
+
+                    <h3>Magnetic Phone Mount</h3>
+                    <p class="p-price">$129.99</p>
+                    <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                </article>
+            </div>
+        </section>
+
+     </main>
+
+
+     <!-- FOOTER-------- -->
+
+      <footer class="footer">
+
+        <div class="wrap footer-grid">
+
+            <div class="footer-brand">
+
+                <span class="brand-icon big"><i class="fa-solid fa-car-side" aria-hidden="true"></i></span>
+                <span class="brand-name">Drive Zone</span>
+            </div>
+
+            <nav class="f-col" aria-label="Products">
+
+                <h3>Products</h3>
+
+                <a href="shop.html">All Products</a>
+                <a href="interior accessories.html">Interior Accessories</a>
+                <a href="exterior accessories.html">Exterior Accessories</a>
+                <a href="car-care.html">Car Care &amp; Cleaning</a>
+            </nav>
+
+            <div class="f-col">
+
+                <h3>Store</h3>
+                <p>123 Your Street Name<br>City, Country</p>
+                <p>Mon - Fri: 9am - 9pm</p>
+                <p><a href="mailto:info@example.com">info@example.com</a></p>
+                <p><a href="tel:+0000000000">000-000-0000</a></p>
+            </div>
+
+            <nav class="f-col" aria-label="Policy">
+
+                <h3>Policy</h3>
+                <a href="terms.html">Terms &amp; Conditions</a>
+                <a href="shipping.html">Shipping Policy</a>
+                <a href="refund.html">Refund Policy</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookie Policy</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+        </div>
+
+        <div class="wrap footer-lower">
+
+            <div class="payments">
+
+                <h3>Payment Methods</h3>
+                <p aria-label="Accepted cards: Visa, Mastercard, American Express, Discover, PayPal">
+                    <i class="fa-brands fa-cc-visa" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-mastercard" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-amex" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-jcb" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-discover" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-diners-club" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-paypal" aria-hidden="true"></i>
+                </p>
+            </div>
+            
+            <div class="community">
+
+                <h3>Join the Community</h3>
+                <p>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                </p>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 by Drive Zone. All rights reserved.</p>
+
+    </footer>
+    
+</body>
+</html>

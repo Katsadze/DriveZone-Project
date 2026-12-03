@@ -427,7 +427,8 @@
 
 /*  Closing CTA ---------- */
 .cta {
-    display: grid; place-items: center;
+    display: grid; 
+    place-items: center;
     min-height: 420px;
     padding: 80px 5%;
     text-align: center;

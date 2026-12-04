@@ -4,6 +4,12 @@
     box-sizing: border-box;
 }
 
+@font-face{
+    font-family: "Black-ops";
+    src: url("BlackOpsOne-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+
 .nav .nav-cart[aria-current="page"] { 
     color: var(--accent-2); 
 }

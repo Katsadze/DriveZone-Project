@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior Accessories | Drive Zone</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="shop.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="interior.css">
+    
+</head>
+<body>
+
+
+    <!-- HEADER------------------- -->
+
+
+    <header class="site-header">
+
+        <input type="checkbox" id="nav-check" class="nav-check" aria-label="Toggle menu">
+
+        <div class="bar">
+            <a href="index.html" class="brand" aria-label="Drive Zone home">
+                <span class="brand-icon"><i class="fa-solid fa-car-side" aria-hidden="true"></i></span>
+                <span class="brand-name">Drive Zone</span>
+            </a>
+
+            <label for="nav-check" class="burger" aria-hidden="true"><i class="fa-solid fa-bars"></i>
+            </label>
+
+            <nav class="nav" aria-label="Main navigation">
+
+                <div class="has-dropdown">
+                    <a href="shop.html" class="dd-toggle" aria-haspopup="true" aria-current="true">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+
+                    <div class="dropdown">
+                        <a href="shop.html">All Products</a>
+                        <a href="interior accessories.html" aria-current="page">Interior Accessories</a>
+                        <a href="exterior accessories.html">Exterior Accessories</a>
+                        <a href="car-care.html">Car Care &amp; Cleaning</a>
+                    </div>
+                </div>
+
+                <a href="shop.html#sale">On Sale</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="login.html" class="nav-login"><i class="fa-solid fa-circle-user" aria-hidden="true"></i> Log In</a>
+
+                <a href="cart.html" class="nav-cart" aria-label="Cart, 0 items">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- INTERIOR BANNER----------------- -->
+
+
+    <main>
+
+        <section class="cat-hero cat-hero-interior">
+            <div class="wrap">
+                <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">/</span>
+                    <a href="shop.html">Shop</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Interior Accessories</span>
+                </nav>
+
+                <p class="eyebrow">Shop by Category</p>
+
+                <h1>Interior Accessories</h1>
+
+                <p class="cat-blurb">Make every journey more comfortable. From seat covers and floor mats to phone mounts and ambient lighting, find the upgrades that make the inside of your car feel like yours.</p>
+
+                <nav class="cat-switch" aria-label="Categories">
+
+                    <a href="interior accessories.html" class="on" aria-current="page">Interior Accessories</a>
+                    <a href="exterior accessories.html">Exterior Accessories</a>
+                    <a href="car-care.html">Car Care &amp; Cleaning</a>
+                    <a href="shop.html">All Products</a>
+                </nav>
+            </div>
+        </section>
+
+
+        <!-- PRODUCT WRAP---------- -->
+
+        <section class="cat-products wrap" aria-labelledby="list-title">
+
+            <h2 id="list-title" class="sr-only">Interior Accessories products</h2>
+
+            <div class="cat-filters" role="group" aria-label="Filter by price">
+                <span class="filters-label">Price:</span>
+
+                    <input type="radio" name="price" id="p-any" class="f f-price" checked><label for="p-any">All prices</label>
+
+                    <input type="radio" name="price" id="p-u25" class="f f-price"><label for="p-u25">Under $25</label>
+
+                    <input type="radio" name="price" id="p-r25" class="f f-price"><label for="p-r25">$25 – $50</label>
+
+                    <input type="radio" name="price" id="p-r100" class="f f-price"><label for="p-r100">$100 – $200</label>
+
+                    <input type="radio" name="price" id="p-o200" class="f f-price"><label for="p-o200">Over $200</label>
+            </div>
+
+            <!-- SORTING SECTION-------------- -->
+
+            <div class="sort">
+
+                <label for="sort">Sort by:</label>
+
+                <select id="sort" name="sort">
+                    <option value="rec" selected>Recommended</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                    <option value="az">Name: A to Z</option>
+                </select>
+            </div>
+
+           <!-- ----------CARDS------------ -->
+
+            <div class="prod-grid">
+                <article class="p-card" 
+                data-range="o200" 
+                style="--r:1;--p:22900;--n:1">
+
+                    <a class="p-media" href="cart.html" aria-label="4K Smart Dash Camera">
+                        <figure class="ph">
+                         <img src="https://img.magnific.com/premium-photo/video-camera-attached-windshield-car-record-driving-prevent-danger-from-driving_11304-1843.jpg?semt=ais_hybrid&w=740&q=80" alt="4K Smart Dash Camera">
+                        </figure>
+                    </a>
+                    <h3>4K Smart Dash Camera</h3>
+                    <p class="p-price">$229.00</p>
+                    <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                </article>
+
+
+                <article class="p-card" 
+                data-range="r100" 
+                style="--r:3;--p:11699;--n:26">
+
+                <a class="p-media" href="cart.html" aria-label="Sport Leather Seat Covers">
+                    <span class="badge">SALE</span>
+
+                    <figure class="ph">
+                        <img src="https://image.made-in-china.com/2f0j00apsbyhPJEGgd/Latest-Design-a-Set-of-Car-Seat-Cover-Black-Sports-Style-Leather-Interior-Trims.webp" alt="Sport Leather Seat Covers">
+                    </figure>
+                </a>
+
+                <h3>Sport Leather Seat Covers</h3>
+                <p class="p-price"><s>$129.99</s> $116.99</p>
+                <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+            </article>
+
+
+            <article class="p-card"  
+             data-range="r25" 
+             style="--r:4;--p:3499;--n:29">
+
+                <a class="p-media" href="cart.html" aria-label="Wireless Car Charger">
+                            
+                          
+                    <figure class="ph"><img src="https://m.media-amazon.com/images/I/71bEEfWMDUL._AC_UF894,1000_QL80_.jpg" alt="Wireless Car Charger" loading="lazy"></figure>
+
+                        </a>
+                        <h3>Wireless Car Charger</h3>
+                        <p class="p-price">$34.99</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+
+                    <article class="p-card" 
+                      data-range="u25" 
+                      style="--r:6;--p:2499;--n:8">
+
+                        <a class="p-media" href="cart.html" aria-label="Carbon Fiber Steering Wheel Cover">
+                            
+                            
+                            <figure class="ph"> <img src="https://m.media-amazon.com/images/I/61Uax8sNtGL._AC_UF894,1000_QL80_.jpg" alt="Carbon Fiber Steering Wheel Cover" loading="lazy"></figure>
+                        </a>
+
+                        <h3>Carbon Fiber Steering Wheel Cover</h3>
+                        <p class="p-price">$24.99</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+                    <article class="p-card"  
+                     data-range="r100" 
+                     style="--r:9;--p:15999;--n:3">
+
+                        <a class="p-media" href="cart.html" aria-label="All-Weather Floor Mats">
+                            
+                           
+                            <figure class="ph"><img src="https://i.pinimg.com/1200x/bb/50/ca/bb50ca3346988b3e1c0381709df2f92b.jpg" alt="All-Weather Floor Mats" loading="lazy"></figure>
+                        </a>
+
+                        <h3>All-Weather Floor Mats</h3>
+                        <p class="p-price">$159.99</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+                    <article class="p-card" 
+                    data-range="r100" 
+                    style="--r:10;--p:11699;--n:18">
+
+                        <a class="p-media" href="cart.html" aria-label="Magnetic Phone Mount">
+                            <span class="badge">SALE</span>
+                            
+                            <figure class="ph"><img src="https://i.pinimg.com/736x/48/d2/88/48d2887d9bd79385c27a38ca2c7ed123.jpg" alt="Magnetic Phone Mount" loading="lazy"></figure>
+                        </a>
+
+                        <h3>Magnetic Phone Mount</h3>
+                        <p class="p-price"><s>$129.99</s> $116.99</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+                    <article class="p-card"  
+                     data-range="u25" 
+                     style="--r:11;--p:1999;--n:4">
+
+                        <a class="p-media" href="cart.html" aria-label="Ambient Interior LED Strip">
+                            
+                           
+                            <figure class="ph"><img src="https://i.pinimg.com/1200x/e7/a9/7b/e7a97b69a88c2cbd90ce847b2707261b.jpg" alt="Ambient Interior LED Strip" loading="lazy"></figure>
+                        </a>
+
+                        <h3>Ambient Interior LED Strip</h3>
+                        <p class="p-price">$19.99</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+                    <article class="p-card extra" 
+                     data-range="r25" 
+                     style="--r:13;--p:3599;--n:19">
+
+                        <a class="p-media" href="cart.html" aria-label="Panoramic Rear-View Mirror">
+                            <span class="badge">SALE</span>
+                            
+                            <figure class="ph"><img src="https://i.pinimg.com/1200x/d2/ee/4a/d2ee4a4a9e60e254a1e054eb63f8ceac.jpg" alt="Panoramic Rear-View Mirror" loading="lazy"></figure>
+                        </a>
+
+                        <h3>Panoramic Rear-View Mirror</h3>
+                        <p class="p-price"><s>$39.99</s> $35.99</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+
+                    <article class="p-card extra" 
+                     data-range="r100" 
+                     style="--r:18;--p:13500;--n:21">
+
+                        <a class="p-media" href="cart.html" aria-label="Premium Leather Seat Covers (Set of 5)">
+                            <span class="badge">SALE</span>
+                          
+                            <figure class="ph"><img src="https://i.pinimg.com/1200x/98/43/b4/9843b407234e5e6548d0e2bc7d3b7e62.jpg" alt="Premium Leather Seat Covers (Set of 5)" loading="lazy"></figure>
+                        </a>
+
+                        <h3>Premium Leather Seat Covers (Set of 5)</h3>
+                        <p class="p-price"><s>$180.00</s> $135.00</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+
+                    <article class="p-card extra" 
+                     data-range="r25" 
+                     style="--r:19;--p:2800;--n:17">
+
+                        <a class="p-media" href="cart.html" aria-label="Leather Steering Wheel Cover">
+                            <span class="badge">SALE</span>
+                            
+
+                            <figure class="ph"><img src="https://i.pinimg.com/1200x/0b/27/f9/0b27f90e2cad6302e08d412df16bcfd5.jpg" alt="Leather Steering Wheel Cover" loading="lazy"></figure>
+                        </a>
+
+                        <h3>Leather Steering Wheel Cover</h3>
+                        <p class="p-price"><s>$35.00</s> $28.00</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+
+
+
+                    <article class="p-card extra"                     
+                     data-range="r25" 
+                     style="--r:20;--p:3850;--n:24">
+
+                        <a class="p-media" href="cart.html" aria-label="RGB LED Interior Light Kit">
+                            <span class="badge">SALE</span>
+                          
+
+                            <figure class="ph"><img src="https://i.pinimg.com/736x/be/42/6f/be426fb1f1cf9e5a6ef43cec3f4e686b.jpg" alt="RGB LED Interior Light Kit" loading="lazy"></figure>
+                        </a>
+
+                        <h3>RGB LED Interior Light Kit</h3>
+                        <p class="p-price"><s>$55.00</s>$38.50</p>
+                        <a class="pill pill-accent" href="cart.html">Add to Cart</a>
+                    </article>
+                 </div>
+
+                 <p class="count" aria-live="polite"></p>
+
+                 <div class="no-results">
+                    <p>No products in this price range.</p>
+                    <label for="p-any" class="pill pill-accent">Show all prices</label>
+                 </div>
+            </section>
+
+
+            <!-- OTHER CATEGORIES--------- -->
+
+            <section class="categories" aria-labelledby="more-title">
+                <div class="wrap">
+                    <h2 id="more-title">Explore More</h2>
+                    <div class="cat-grid">
+                        <a class="cat-card" href="exterior accessories.html">
+                            <figure class="ph">
+                                <img src="8d274efddc9f76bc1484c1181bd85264.jpg" alt="Exterior Accessories" loading="lazy">
+                            </figure>
+                            <span>Exterior Accessories</span>
+                        </a>
+
+                        <a class="cat-card" href="car-care.html">
+
+                        <figure class="ph">
+                            <img src="https://media.base44.com/images/public/6a76389909c643709585dd1f/f1b9e2a09_how-often-to-wash-and-wax-car-michigan.jpg" alt="Car cleaning" loading="lazy">
+                        </figure>
+                        <span>Car Care &amp; Cleaning</span>
+                       </a>
+
+                       <a class="cat-card" href="shop.html">
+                        <figure class="ph">
+                            <img src="https://i.pinimg.com/736x/ed/bc/cc/edbccca0f67d5f9cf2873c6c9c5665a9.jpg" alt="car shop wheels">
+                        </figure>
+                        <span>All Products</span>
+                       </a>
+                    </div>
+                </div> 
+            </section>
+        </main>
+
+
+
+        <!-- FOOTER-SAME AS HTML------------- -->
+
+         <footer class="footer">
+
+        <div class="wrap footer-grid">
+
+            <div class="footer-brand">
+
+                <span class="brand-icon big"><i class="fa-solid fa-car-side" aria-hidden="true"></i></span>
+                <span class="brand-name">Drive Zone</span>
+            </div>
+
+            <nav class="f-col" aria-label="Products">
+
+                <h3>Products</h3>
+                <a href="shop.html">All Products</a>
+                <a href="interior accessories.html">Interior Accessories</a>
+                <a href="exterior accessories.html">Exterior Accessories</a>
+                <a href="car-care.html">Car Care &amp; Cleaning</a>
+            </nav>
+
+            <div class="f-col">
+
+                <h3>Store</h3>
+                <p>123 Your Street Name<br>City, Country</p>
+                <p>Mon - Fri: 9am - 9pm</p>
+                <p><a href="mailto:info@example.com">info@example.com</a></p>
+                <p><a href="tel:+0000000000">000-000-0000</a></p>
+            </div>
+
+            <nav class="f-col" aria-label="Policy">
+
+                <h3>Policy</h3>
+                <a href="terms.html">Terms &amp; Conditions</a>
+                <a href="shipping.html">Shipping Policy</a>
+                <a href="refund.html">Refund Policy</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookie Policy</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+        </div>
+
+        <div class="wrap footer-lower">
+
+            <div class="payments">
+
+                <h3>Payment Methods</h3>
+
+                <p aria-label="Accepted cards: Visa, Mastercard, American Express, Discover, PayPal">
+                    <i class="fa-brands fa-cc-visa" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-mastercard" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-amex" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-jcb" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-discover" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-diners-club" aria-hidden="true"></i>
+                    <i class="fa-brands fa-cc-paypal" aria-hidden="true"></i>
+                </p>
+            </div>
+            <div class="community">
+
+                <h3>Join the Community</h3>
+
+                <p>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                </p>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 by Drive Zone. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

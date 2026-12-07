@@ -1,0 +1,361 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.eyebrow { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-2); 
+    font-size: 13px; 
+    font-weight: 700; 
+    letter-spacing: .22em; 
+    text-transform: uppercase; 
+}
+
+.legal-hero h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.legal-hero {
+    padding: 36px 0 60px;
+    border-bottom: 1px solid #1f1f1f;
+
+    background: linear-gradient(rgba(10,6,3,.65)),
+    url(https://i.pinimg.com/736x/c5/fd/e5/c5fde5664ebd44909c372c4b54eb9300.jpg);
+}
+
+.crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 34px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.crumbs a:hover {
+    color: var(--accent-2);
+    text-decoration: underline;
+}
+
+.crumbs [aria-current] {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.legal-hero h1 { 
+    margin: 12px 0 14px; 
+    font-size: clamp(34px, 6vw, 68px); 
+    font-weight: 800; 
+    line-height: 1.08; 
+    text-transform: uppercase; 
+}
+
+.updated { 
+    color: var(--muted); 
+    font-size: 15px; 
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* CENTERD TEXT HERE------------------------- */
+
+.legal {
+    max-width: 860px;
+    padding: 64px 0 40px;
+}
+
+.toc {
+    margin-bottom: 55px;
+    padding: 30px 34px;
+    border: 1px solid #2a2a2a;
+    border-radius: 22px;
+    background: linear-gradient(
+        180deg,
+        #131313,
+        #0b0b0b);
+}
+
+.toc h2 { 
+    margin-bottom: 18px; 
+    font-size: 14px; 
+    font-weight: 800; 
+    letter-spacing: .2em; 
+    text-transform: uppercase; 
+    color: var(--accent-2); 
+}
+
+.toc ol { 
+    columns: 2; 
+    column-gap: 40px; 
+    padding-left: 22px; 
+}
+
+.toc li { 
+    break-inside: avoid;
+    padding: 5px 0; 
+    color: var(--muted); 
+    font-size: 15px; 
+    }
+
+.toc li::marker { 
+    color: var(--accent-2); 
+    font-weight: 700; 
+}
+
+.toc a { 
+    color: #e4e4e4; 
+    transition: color .2s; 
+}
+
+.toc a:hover { 
+    color: var(--accent-2); 
+    text-decoration: underline; 
+}
+
+
+/* SECTION OF NUMBERING */
+
+
+.legal-body { 
+    counter-reset: term; 
+}
+
+.term { 
+    counter-increment: term; 
+    padding: 34px 0; 
+    border-top: 1px solid #1f1f1f; 
+    scroll-margin-top: 108px; 
+}
+
+.term:first-child { 
+    border-top: 0;
+    padding-top: 0; 
+}
+
+.term h2 {
+    display: flex; 
+    align-items: center; 
+    gap: 16px;
+    margin-bottom: 18px;
+    font-size: clamp(22px, 2.6vw, 28px);
+    font-weight: 700;
+    line-height: 1.25;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.term h2::before {
+    content: counter(term);
+    display: grid; 
+    place-items: center;
+    flex-shrink: 0;
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(
+        180deg, 
+        var(--accent-2), 
+        var(--accent-dark));
+    font-size: 17px; 
+    font-weight: 800;
+    box-shadow: 0 8px 20px rgba(217,72,15,.3);
+}
+
+
+.term p, .term li { 
+    color: #cfcfcf; 
+    font-size: 17px; 
+    line-height: 1.85; 
+}
+
+.term p + p, .term p + ul, .term ul + p { 
+    margin-top: 14px; 
+}
+
+.term ul { 
+    padding-left: 24px; 
+}
+
+.term li { 
+    padding: 3px 0 3px 4px; 
+}
+
+.term li::marker { 
+    color: var(--accent-2); 
+}
+
+.term strong { 
+    color: var(--white); 
+}
+
+.term a { 
+    color: var(--accent-2); 
+    text-decoration: underline; 
+    text-underline-offset: 3px; 
+}
+
+.term a:hover { 
+    color: var(--white); 
+}  
+
+.note {
+    margin-bottom: 18px;
+    padding: 18px 22px;
+    border-left: 4px solid var(--accent-2);
+    border-radius: 0 14px 14px 0;
+    background: rgba(217,72,15,.12);
+}
+
+
+/* QUESTION STRIP SECTION-------------- */
+
+.legal-help {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-top: 36px;
+    padding: 34px 38px;
+    border-radius: 24px;
+    background: linear-gradient(
+        180deg,
+        var(--accent-2),
+        var(--accent-dark));
+        box-shadow: 0 20px 44px rgba(0,0,0,.45);
+}
+
+.legal-help h2 { 
+    margin-bottom: 4px; 
+    font-size: 22px; 
+    font-weight: 800; 
+    text-transform: none; 
+    letter-spacing: 0; 
+}
+
+.legal-help p {
+    color: rgba(255,255,255,.9);
+
+}
+
+.legal-help .pill-accent { 
+    background: #fff; 
+    color: var(--accent-dark); 
+    padding: 13px 34px; 
+}
+
+.legal-help .pill-accent:hover {
+    background: white;
+    color: var(--accent);
+}
+
+.legal-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    padding: 40px 0 100px;
+}
+
+.legal-gallery .ph {
+    aspect-ratio: 4 / 3;
+    border-radius: 24px;
+    box-shadow: 0 20px 44px rgba(0,0,0,.45);
+}
+
+.legal-gallery .ph img { 
+    transition: transform .6s; 
+}
+
+.legal-gallery .ph:hover img { 
+    transform: scale(1.06); 
+}
+
+
+/* RESPONSIVITY-------------- */
+
+
+@media (max-width: 860px) {
+    .legal-hero { 
+        padding: 28px 0 44px; 
+    }
+
+    .crumbs {
+        margin-bottom: 24px; 
+    }
+
+    .legal { 
+        padding: 44px 0 28px; 
+    }
+
+    .toc { 
+        padding: 24px 22px; 
+        margin-bottom: 40px; 
+    }
+
+    .toc ol { 
+        columns: 1; 
+    }
+
+    .term { 
+        padding: 28px 0; 
+    }
+
+    .legal-gallery { 
+        gap: 16px; 
+        padding-bottom: 72px; 
+    }
+}
+
+@media (max-width: 640px) {
+    .term p, .term li { 
+        font-size: 16px; 
+        line-height: 1.8; 
+    }
+
+    .term h2::before { 
+        width: 36px; 
+        height: 36px; 
+        font-size: 15px; 
+    }
+
+    .legal-help { 
+        padding: 26px 22px; 
+    }
+
+    .legal-help .pill { 
+        width: 100%; 
+    }
+
+    .legal-gallery { 
+        grid-template-columns: 1fr; 
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { 
+        scroll-behavior: auto; 
+    }
+
+    *, *::before, *::after { 
+        animation: none !important; 
+        transition: none !important; 
+    }
+}
+
+
+
+
+
+
+
+

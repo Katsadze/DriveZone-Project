@@ -442,7 +442,13 @@
 }
 
 @media (max-width: 560px) {
-    .shop-main { grid-template-columns: 1fr; grid-template-areas: "title" "sort" "count" "grid" "empty" "more"; }
+    .shop-main { 
+        grid-template-columns: 1fr; 
+        grid-template-areas: 
+        "title" "sort" 
+        "count" "grid" 
+        "empty" "more"; 
+    }
 
     .sort {
          margin-bottom: 14px; 
@@ -484,125 +490,9 @@
     }
 }
 
-/* CATEGORY FILTER NO JAVASCRIPT */
-
-
-.shop:has(#interior:target) .p-card:not([data-tags~="interior"]) {
-    display: none !important;
-}
-
-.shop:has(#exterior:target) .p-card:not([data-tags~="exterior"]) { display: none !important; }
-
-.shop:has(#care:target) .p-card:not([data-tags~="care"]) {
-     display: none !important; 
-}
-
-.shop:has(#best:target) .p-card:not([data-tags~="best"]) { 
-    display: none !important; 
-}
-
-.shop:has(#sale:target) .p-card:not([data-tags~="sale"]) { 
-    display: none !important; 
-}
-
-/* PRICES---------------- */
-
-.shop:has(#p-u25:checked) .p-card:not([data-range="u25"]) {
-    display: none !important;
-}
-
-.shop:has(#p-r25:checked) .p-card:not([data-range="r25"]) { 
-    display: none !important; 
-}
-
-.shop:has(#p-r50:checked) .p-card:not([data-range="r50"]) { 
-    display: none !important; 
-}
-
-.shop:has(#p-r100:checked) .p-card:not([data-range="r100"]) { 
-    display: none !important; 
-}
-
-.shop:has(#p-o200:checked) .p-card:not([data-range="o200"]) { 
-    display: none !important; 
-}
-
-/* PAGE TITLE WITH CATEGORY------------- */
-
-
-.shop:has(#interior:target) .t-all { 
-    display: none; 
-}
-
-.shop:has(#interior:target) .t-interior { 
-    display: inline; 
-}
-
-.shop:has(#exterior:target) .t-all { 
-    display: none; 
-}
-
-.shop:has(#exterior:target) .t-exterior { 
-    display: inline; 
-}
-
-.shop:has(#care:target) .t-all { 
-    display: none; 
-}
-
-.shop:has(#care:target) .t-care { 
-    display: inline; 
-}
-
-.shop:has(#best:target) .t-all { 
-    display: none; 
-}
-
-.shop:has(#best:target) .t-best { 
-    display: inline; 
-}
-
-.shop:has(#sale:target) .t-all { 
-    display: none; 
-}
-
-.shop:has(#sale:target) .t-sale { 
-    display: inline; 
-}
 
 
 
-/* ORDER SORTING SECTION----------------- */
-
-.shop:has(#sort option[value="low"]:checked) .p-card {
-    order: var(--p);
-}
-
-.shop:has(#sort option[value="high"]:checked) .p-card { 
-    order: calc(var(--p) * -1); 
-}
-
-.shop:has(#sort option[value="az"]:checked)   .p-card { 
-    order: var(--n); 
-}
-
-
-/* LOAD MORE -------------------- */
-
-
-.shop:has(.anchor:target:not(#all)) .extra,
-.shop:has(.f-price:not(#p-any):checked) .extra,
-.shop:has(#sort option:not([value="rec"]):checked) .extra,
-.shop:has(#load-more:checked) .extra { 
-    display: block; 
-}
-
-.shop:has(.anchor:target:not(#all)) .load-more,
-.shop:has(.f-price:not(#p-any):checked) .load-more,
-.shop:has(#sort option:not([value="rec"]):checked) .load-more,
-.shop:has(#load-more:checked) .load-more { 
-    display: none; 
-}
 
 
 

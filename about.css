@@ -398,7 +398,11 @@
     transition: transform .25s, border-color .25s;
 }
 
-.summary div:hover { transform: translateY(-4px); border-color: var(--st-orange); }
+.summary div:hover { 
+    transform: translateY(-4px); 
+    border-color: var(--st-orange); 
+}
+
 .summary dt {
     margin-bottom: 8px;
     color: var(--st-muted);
@@ -417,7 +421,8 @@
 .summary .sum-profit { 
     background: linear-gradient(135deg, 
      rgba(255,120,0,.22),
-     rgba(255,230,167,.08)); border-color: var(--st-orange); 
+     rgba(255,230,167,.08)); 
+     border-color: var(--st-orange); 
     }
 
 .summary .sum-profit dd { 
@@ -632,23 +637,36 @@
 }
 
 @media (max-width: 425px) {
-    .summary { grid-template-columns: 1fr; }
+    .summary { 
+        grid-template-columns: 1fr; 
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .sales * { transition: none !important; }
+    .sales * { 
+        transition: none !important; 
+    }
 }
 
 
 
 @media (max-width: 600px) {
-    .split-text .lead { font-size: 19px; }
+    .split-text .lead { 
+        font-size: 19px; 
+    }
 
-    .closing-line { font-size: 18px; margin-top: 40px; }
+    .closing-line { 
+        font-size: 18px; 
+        margin-top: 40px; 
+    }
 
-    .cta { min-height: 360px; }
+    .cta { 
+        min-height: 360px; 
+    }
     
-    .cta-actions .pill { width: 100%; }
+    .cta-actions .pill { 
+        width: 100%; 
+    }
 }
 
 
@@ -683,6 +701,7 @@
 
 @keyframes about-zoom{
     from{ scale: 1.25; }
+    
     to  { scale: 1; }
 }
 

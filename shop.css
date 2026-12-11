@@ -290,15 +290,30 @@
 
 /* PRODUCT GRID STYLE----------------- */
 
-.shop-grid { grid-area: grid; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; align-items: start; }
+.shop-grid { grid-area: grid; display: grid; 
+    grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; align-items: start; }
 
-.shop-grid .p-card { order: var(--r); }     
+.shop-grid .p-card { 
+    order: var(--r); 
+}     
        /* "Recommended" order */
-.shop-grid .p-media .ph { transition: transform .5s; }
+.shop-grid .p-media .ph { 
+    transition: transform .5s; 
+}
 
-.shop-grid .p-card h3 { margin-top: 2px; min-height: 2.7em; line-height: 1.35; display: flex; align-items: center; justify-content: center; }
+.shop-grid .p-card h3 { 
+    margin-top: 2px; 
+    min-height: 2.7em; 
+    line-height: 1.35; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
 
-.shop-grid .p-card { counter-increment: shown; animation: shop-in .45s ease both; } 
+.shop-grid .p-card { 
+    counter-increment: shown; 
+    animation: shop-in .45s ease both; 
+} 
 
 @keyframes shop-in { 
     from { 

@@ -136,10 +136,15 @@
 
 .map-slot:not(:has(iframe))::after {
     content: "Map goes here";
-    position: absolute; inset: 0;
-    display: grid; place-items: center;
+    position: absolute; 
+    inset: 0;
+    display: grid; 
+    place-items: center;
     color: #4a4a4a;
-    font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    font-size: 12px; 
+    font-weight: 600; 
+    letter-spacing: .14em; 
+    text-transform: uppercase;
 }
 
 /* RIGHT COLUMN IS HERE  */
@@ -427,6 +432,7 @@
     .map-slot { 
         flex: none; 
         aspect-ratio: 16 / 10; 
+        height: 220px;
         min-height: 0; 
     }
 

@@ -432,7 +432,6 @@
     .map-slot { 
         flex: none; 
         aspect-ratio: 16 / 10; 
-        height: 220px;
         min-height: 0; 
     }
 

@@ -10,12 +10,6 @@
     font-display: swap;
 }
 
-.nav a[aria-current="page"] { 
-    text-decoration: underline; 
-    text-underline-offset: 8px; 
-    text-decoration-thickness: 2px; 
-}
-
 .shop {
     padding: 36px 0 90px;
 }

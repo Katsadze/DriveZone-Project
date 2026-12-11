@@ -4,6 +4,12 @@
     box-sizing: border-box;
 }
 
+.dropdown a[aria-current="page"] { 
+    background: rgba(217,72,15,.2); 
+    color: var(--accent-2); 
+    text-decoration: none; 
+}
+
 .sort {
     grid-area: sort;
     display: flex;

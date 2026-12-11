@@ -240,7 +240,7 @@ img{
 
 .has-dropdown:hover .dd-toggle i,
 .has-dropdown:focus-within .dd-toggle i { 
-    transform: rotate(180deg); 
+    transform: rotate(90deg); 
 }
 
 .nav-login { 

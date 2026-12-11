@@ -21,10 +21,14 @@
     position: relative;
     min-height: 480px;
     padding: 70px 0;
+    
 
     background:
         linear-gradient(rgba(10,6,3,.55), rgba(10,6,3,.55)),
-        linear-gradient(135deg, #1b0e07, #2e1305 50%, #120905);    
+        url(https://4kwallpapers.com/images/walls/thumbs_3t/1147.jpg)center / cover no-repeat, 
+        #120905;
+        
+        
 }
 
 .page-hero-grid {
@@ -245,7 +249,7 @@
     top: 0;
     z-index: 3;
     padding-block: 18px;
-    background: linear-gradient(180deg, #ff8a1f, var(--st-orange));
+    background: linear-gradient(180deg, #d46b08, var(--st-orange));
     color: #120a02;
     font-size: 12px;
     font-weight: 800;
@@ -257,7 +261,7 @@
 
 .sales-table .cat-row th {
     padding: 16px 12px;
-    background: #000;
+    background: #e45706;
     border-top: 2px solid var(--st-line);
     border-bottom: 1px solid var(--st-line);
     color: var(--st-yellow);
@@ -442,7 +446,7 @@
     
     background:
         linear-gradient(rgba(5,5,5,.6), rgba(5,5,5,.6)),
-        linear-gradient(120deg, #120905, #2a1206 50%, #0b0b0b);
+        linear-gradient(120deg, #120905, #b6450c 50%, #0b0b0b);
 }
 .cta h2 { 
     font-size: clamp(30px, 4.6vw, 52px); 
